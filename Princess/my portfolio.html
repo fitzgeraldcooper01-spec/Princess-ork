@@ -1,0 +1,891 @@
+!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Princess LT Scott | Luxury Hair & Styling in Congo Town, Liberia</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cormorant Garamond (Serif) & Plus Jakarta Sans (Sans-Serif) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ink: '#1E1B4B',
+                        slate: '#475569',
+                        'rose-accent': '#DB2777',
+                        'rose-soft': '#FCE7F3',
+                        'rose-blush': '#FDF2F8',
+                        'blue-accent': '#2563EB',
+                        'blue-soft': '#DBEAFE',
+                        'blue-airy': '#EFF6FF',
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gradient-to-br from-rose-blush via-white to-blue-airy text-ink font-sans antialiased selection:bg-rose-accent selection:text-white overflow-x-hidden">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-gradient-to-r from-rose-accent to-blue-accent text-white text-xs sm:text-sm py-2 px-4 text-center tracking-wide shadow-sm">
+        <span>✨ Accepting Luxury Wig Orders & Salon Bookings in Congo Town, Monrovia</span>
+        <span class="mx-2 opacity-75">•</span>
+        <a href="tel:0880725140" class="underline font-semibold hover:text-rose-soft">Call / WhatsApp: 0880725140</a>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header id="navbar" class="sticky top-0 z-40 bg-white/85 backdrop-blur-md border-b border-rose-soft/80 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo -->
+                <a href="#home" class="flex items-center space-x-3 group">
+                    <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-rose-accent to-blue-accent flex items-center justify-center text-white font-serif text-xl font-bold shadow-md group-hover:scale-105 transition-transform">
+                        P
+                    </div>
+                    <div>
+                        <span class="block font-serif text-2xl font-bold tracking-tight text-ink leading-none">Princess LT Scott</span>
+                        <span class="block text-[10px] uppercase tracking-[0.25em] text-rose-accent font-semibold mt-0.5">Hair Boutique & Studio</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate">
+                    <a href="#home" class="hover:text-rose-accent transition-colors">Home</a>
+                    <a href="#about" class="hover:text-rose-accent transition-colors">About</a>
+                    <a href="#services" class="hover:text-rose-accent transition-colors">Services</a>
+                    <a href="#showcase" class="hover:text-rose-accent transition-colors">Signature & Reviews</a>
+                </nav>
+
+                <!-- Desktop CTA Button -->
+                <div class="hidden md:flex items-center space-x-3">
+                    <a href="#booking" class="bg-gradient-to-r from-rose-accent to-blue-accent hover:opacity-95 text-white px-6 py-2.5 rounded-full text-sm font-semibold shadow-md hover:shadow-lg transition-all">
+                        Book Appointment
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Toggle Button -->
+                <button id="mobile-menu-btn" aria-label="Open navigation menu" class="md:hidden p-2.5 rounded-xl text-ink hover:bg-rose-soft/60 focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white/95 backdrop-blur-md border-b border-rose-soft px-4 pt-3 pb-6 space-y-2.5 shadow-xl">
+            <a href="#home" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-ink hover:bg-rose-blush">Home</a>
+            <a href="#about" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-ink hover:bg-rose-blush">About Princess</a>
+            <a href="#services" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-ink hover:bg-rose-blush">Services & Hair</a>
+            <a href="#showcase" class="mobile-link block px-3 py-2.5 rounded-xl text-base font-medium text-ink hover:bg-rose-blush">Signature & Reviews</a>
+            <div class="pt-2">
+                <a href="#booking" class="mobile-link block w-full text-center bg-gradient-to-r from-rose-accent to-blue-accent text-white py-3 rounded-full font-semibold shadow-md">
+                    Book Your Session
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section (Minimalist Typography + 1 Single Editorial Visual) -->
+    <section id="home" class="relative overflow-hidden py-14 sm:py-20 lg:py-24 bg-gradient-to-br from-rose-soft/60 via-white to-blue-soft/60 border-b border-blue-soft/60">
+        <!-- Soft Pastel Decorative Orbs -->
+        <div class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-rose-accent/10 blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -right-24 w-96 h-96 rounded-full bg-blue-accent/10 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Hero Content -->
+                <div class="lg:col-span-7 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center space-x-2 bg-white/90 border border-rose-soft px-4 py-1.5 rounded-full shadow-sm">
+                        <span class="w-2 h-2 rounded-full bg-rose-accent"></span>
+                        <span class="text-xs uppercase tracking-widest font-semibold text-blue-accent">Congo Town, Monrovia • Liberia</span>
+                    </div>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-ink leading-[1.12]">
+                        Effortless Beauty & <span class="italic text-transparent bg-clip-text bg-gradient-to-r from-rose-accent to-blue-accent">Luxury Hair</span> Crafted for You.
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Welcome to the official portfolio of <strong>Princess LT Scott</strong> — Hair Stylist & Hair Boutique Owner in Congo Town. Specializing in 100% raw virgin hair bundles, custom HD lace wigs, and flawless protective styling.
+                    </p>
+
+                    <!-- Action Buttons + Quick Copy Contact -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
+                        <a href="#booking" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-gradient-to-r from-rose-accent to-blue-accent hover:opacity-95 text-white font-semibold text-sm tracking-wide shadow-lg transition-all flex items-center justify-center gap-2">
+                            <span>Book Appointment</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                        <div class="w-full sm:w-auto flex items-center justify-center gap-2 bg-white border border-blue-soft px-4 py-2.5 rounded-full shadow-sm">
+                            <a href="tel:0880725140" class="text-sm font-bold text-ink hover:text-rose-accent transition-colors flex items-center gap-1.5">
+                                <i class="fa-solid fa-phone text-blue-accent text-xs"></i>
+                                <span>0880725140</span>
+                            </a>
+                            <span class="text-slate/30">|</span>
+                            <button type="button" id="hero-copy-btn" class="text-xs font-semibold text-rose-accent hover:underline px-1.5 py-0.5 rounded">
+                                Copy
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Clean Typographic Metrics -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-rose-soft/80 max-w-md mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-serif text-2xl sm:text-3xl font-bold text-rose-accent">100%</p>
+                            <p class="text-xs text-slate font-medium">Raw Virgin Hair</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl sm:text-3xl font-bold text-blue-accent">500+</p>
+                            <p class="text-xs text-slate font-medium">Happy Clients</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl sm:text-3xl font-bold text-ink">5.0 ★</p>
+                            <p class="text-xs text-slate font-medium">Congo Town Rated</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Single Editorial Accent Portrait -->
+                <div class="lg:col-span-5">
+                    <div class="relative mx-auto max-w-sm">
+                        <div class="absolute -inset-3 rounded-[2rem] bg-gradient-to-tr from-rose-accent/25 to-blue-accent/25 blur-md pointer-events-none"></div>
+                        <div class="relative rounded-[2rem] overflow-hidden shadow-xl border-4 border-white bg-rose-soft aspect-[4/5]">
+                            <img 
+                                src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=800&q=80" 
+                                alt="Princess LT Scott Luxury Hair Studio" 
+                                onerror="this.onerror=null; this.src='https://placehold.co/700x875/FCE7F3/DB2777?text=Princess+LT+Scott';"
+                                class="w-full h-full object-cover object-center"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/10 to-transparent"></div>
+                            <div class="absolute bottom-5 left-5 right-5 text-white">
+                                <span class="inline-block text-[10px] uppercase tracking-widest bg-white/20 backdrop-blur-md px-2.5 py-0.5 rounded-full font-semibold mb-1.5">
+                                    Founder & Master Stylist
+                                </span>
+                                <h2 class="font-serif text-2xl font-bold">Princess LT Scott</h2>
+                                <p class="text-xs text-blue-soft mt-0.5 flex items-center gap-1.5">
+                                    <i class="fa-solid fa-location-dot text-rose-soft"></i> Congo Town, Monrovia
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Princess LT Scott Section (Pure Typography + Icon Cards, Zero Extra Photos) -->
+    <section id="about" class="py-16 sm:py-24 bg-white/70">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+                <!-- Left Story Content -->
+                <div class="lg:col-span-7 space-y-5">
+                    <span class="text-xs uppercase tracking-[0.25em] text-rose-accent font-bold">About My Hair Business</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-ink leading-tight">
+                        Elevating Confidence & Hair Care in Congo Town.
+                    </h2>
+                    <p class="text-slate text-base leading-relaxed">
+                        Hello, gorgeous! I’m <strong>Princess LT Scott</strong>, a passionate hairstylist and boutique owner based in <strong>Congo Town, Monrovia</strong>. My mission is to provide women across Liberia with tangle-free, long-lasting hair extensions and gentle salon styling that celebrates your natural beauty.
+                    </p>
+                    <p class="text-slate text-base leading-relaxed">
+                        Whether you need silky bone-straight bundles, a custom glueless frontal unit, neat knotless braids, or bridal glam, every appointment and hair order receives personal care and attention to detail.
+                    </p>
+                    <div class="pt-2 flex flex-wrap items-center gap-4">
+                        <a href="https://wa.me/231880725140?text=Hello%20Princess%20LT%20Scott!%20I%20would%20love%20to%20inquire%20about%20your%20hair%20collection%20and%20services." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 bg-blue-accent hover:bg-blue-700 text-white px-6 py-3 rounded-full text-sm font-semibold shadow-md transition-all">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span>Chat on WhatsApp</span>
+                        </a>
+                        <span class="text-sm text-slate">Direct Line: <a href="tel:0880725140" class="text-rose-accent font-bold underline">0880725140</a></span>
+                    </div>
+                </div>
+
+                <!-- Right Feature Pillars (Clean Pastel Gradient Cards) -->
+                <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">
+                    <div class="p-6 rounded-3xl bg-gradient-to-r from-rose-blush to-white border border-rose-soft shadow-sm flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-2xl bg-rose-soft text-rose-accent flex items-center justify-center shrink-0 text-lg">
+                            <i class="fa-solid fa-crown"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-serif text-xl font-bold text-ink">100% Authentic Virgin Hair</h3>
+                            <p class="text-xs sm:text-sm text-slate mt-1 leading-relaxed">Double-drawn bundles & HD lace wigs sourced for softness, shine, and multi-year durability.</p>
+                        </div>
+                    </div>
+
+                    <div class="p-6 rounded-3xl bg-gradient-to-r from-blue-airy to-white border border-blue-soft shadow-sm flex items-start gap-4">
+                        <div class="w-11 h-11 rounded-2xl bg-blue-soft text-blue-accent flex items-center justify-center shrink-0 text-lg">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-serif text-xl font-bold text-ink">Custom Glueless Units</h3>
+                            <p class="text-xs sm:text-sm text-slate mt-1 leading-relaxed">Pre-plucked hairlines, bleached knots, and secure elastic bands tailored to your fit.</p>
+                        </div>
+                    </div>
+
+                    <div class="p-6 rounded-3xl bg-gradient-to-r from-rose-blush via-white to-blue-airy border border-rose-soft shadow-sm flex items-start gap-4 sm:col-span-2 lg:col-span-1">
+                        <div class="w-11 h-11 rounded-2xl bg-ink text-white flex items-center justify-center shrink-0 text-lg">
+                            <i class="fa-solid fa-truck-fast"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-serif text-xl font-bold text-ink">Congo Town Studio & Delivery</h3>
+                            <p class="text-xs sm:text-sm text-slate mt-1 leading-relaxed">Private studio appointments in Congo Town plus fast hair delivery across Monrovia.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Minimalist Services & Hair Boutique Section (Icon-Driven Cards, No Photos) -->
+    <section id="services" class="py-16 sm:py-24 bg-gradient-to-b from-blue-airy/60 via-rose-blush/50 to-white border-y border-blue-soft/60">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto space-y-3 mb-10">
+                <span class="text-xs uppercase tracking-[0.25em] text-blue-accent font-bold">Services & Boutique Menu</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-ink">Hair Collection & Salon Care</h2>
+                <p class="text-sm sm:text-base text-slate">
+                    Filter by category below and click <strong>"Book This Style"</strong> to automatically select it in the booking form.
+                </p>
+            </div>
+
+            <!-- Interactive Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-2.5 sm:gap-3 mb-12" id="filter-buttons">
+                <button data-filter="all" class="filter-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-gradient-to-r from-rose-accent to-blue-accent text-white shadow-md">
+                    All Offerings
+                </button>
+                <button data-filter="wigs" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-white text-slate border border-rose-soft hover:border-rose-accent">
+                    Luxury Wigs & Bundles
+                </button>
+                <button data-filter="styling" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-white text-slate border border-blue-soft hover:border-blue-accent">
+                    Braids & Silk Press
+                </button>
+                <button data-filter="bridal" class="filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all bg-white text-slate border border-rose-soft hover:border-rose-accent">
+                    Bridal & Event Hair
+                </button>
+            </div>
+
+            <!-- Sleek Icon-Based Services Grid -->
+            <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Cards injected via JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Compact Signature Styles & Client Love Showcase (Only 1 Curated Photo + Testimonials) -->
+    <section id="showcase" class="py-16 sm:py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto space-y-3 mb-14">
+                <span class="text-xs uppercase tracking-[0.25em] text-rose-accent font-bold">Signature Work & Reviews</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-ink">Signature Styles & Client Love</h2>
+                <p class="text-sm text-slate">Trusted by women across Congo Town, Sinkor, and Greater Monrovia.</p>
+            </div>
+
+            <!-- 2 Curated Signature Highlight Cards (1 Minimal Photo + 1 Clean Typographic Look Card) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
+                <!-- Curated Card 1 (Single Accent Photo) -->
+                <div class="rounded-3xl overflow-hidden bg-gradient-to-br from-rose-blush to-blue-airy border border-rose-soft shadow-sm grid grid-cols-1 sm:grid-cols-12 items-center">
+                    <div class="sm:col-span-5 h-56 sm:h-full bg-rose-soft">
+                        <img 
+                            src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=600&q=80" 
+                            alt="Signature Body Wave & HD Frontal Melt" 
+                            onerror="this.onerror=null; this.src='https://placehold.co/500x600/DBEAFE/2563EB?text=Signature+Wave';"
+                            class="w-full h-full object-cover"
+                        >
+                    </div>
+                    <div class="sm:col-span-7 p-6 sm:p-7 space-y-3">
+                        <span class="inline-block text-[11px] uppercase tracking-widest font-bold text-rose-accent bg-white px-3 py-1 rounded-full shadow-xs">
+                            Most Requested
+                        </span>
+                        <h3 class="font-serif text-2xl font-bold text-ink">HD Lace Frontal & Body Wave</h3>
+                        <p class="text-xs sm:text-sm text-slate leading-relaxed">
+                            Invisible hairline customization with bouncy, voluminous raw curls that hold their pattern effortlessly.
+                        </p>
+                        <button type="button" onclick="selectServiceAndScroll('HD Lace Frontal Wig Install')" class="text-xs font-bold text-blue-accent hover:underline inline-flex items-center gap-1.5 pt-1">
+                            <span>Request This Style</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Curated Card 2 (Clean Typographic & Icon Card - No Photo) -->
+                <div class="rounded-3xl p-7 sm:p-8 bg-gradient-to-br from-blue-soft/70 via-white to-rose-soft/70 border border-blue-soft shadow-sm flex flex-col justify-between space-y-5">
+                    <div class="space-y-3">
+                        <div class="flex items-center justify-between">
+                            <span class="inline-block text-[11px] uppercase tracking-widest font-bold text-blue-accent bg-white px-3 py-1 rounded-full">
+                                Bridal & VIP Package
+                            </span>
+                            <div class="w-10 h-10 rounded-full bg-white text-rose-accent flex items-center justify-center shadow-xs">
+                                <i class="fa-solid fa-gem"></i>
+                            </div>
+                        </div>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink">Custom Glueless Units & Bridal Glam</h3>
+                        <p class="text-xs sm:text-sm text-slate leading-relaxed">
+                            Designed for busy professionals, graduates, and brides in Monrovia. Ready-to-wear custom units and sculpted event updos crafted with zero tension.
+                        </p>
+                    </div>
+                    <div class="pt-2">
+                        <button type="button" onclick="selectServiceAndScroll('Custom Glueless Wig Unit')" class="text-xs font-bold text-rose-accent hover:underline inline-flex items-center gap-1.5">
+                            <span>Order Custom Unit</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 Clean Client Testimonials -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-6 rounded-3xl bg-rose-blush/60 border border-rose-soft space-y-4">
+                    <div class="flex text-rose-accent text-xs gap-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-ink/90 leading-relaxed italic">
+                        "Princess installed my HD frontal wig and nobody could tell it was lace! Her hands are gentle and her Congo Town studio is spotless."
+                    </p>
+                    <div class="pt-3 border-t border-rose-soft flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-rose-accent text-white font-serif font-bold flex items-center justify-center text-sm">M</div>
+                        <div>
+                            <h4 class="font-semibold text-xs text-ink">Martha K. Johnson</h4>
+                            <p class="text-[11px] text-slate">Congo Town, Monrovia</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-6 rounded-3xl bg-blue-airy/70 border border-blue-soft space-y-4">
+                    <div class="flex text-blue-accent text-xs gap-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-ink/90 leading-relaxed italic">
+                        "I bought 3 bundles of Raw Curly hair from Princess LT Scott over a year ago and the curls still bounce like day one. True quality!"
+                    </p>
+                    <div class="pt-3 border-t border-blue-soft flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-blue-accent text-white font-serif font-bold flex items-center justify-center text-sm">D</div>
+                        <div>
+                            <h4 class="font-semibold text-xs text-ink">Decontee Williams</h4>
+                            <p class="text-[11px] text-slate">Sinkor, Monrovia</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-6 rounded-3xl bg-gradient-to-br from-rose-blush/60 to-blue-airy/60 border border-rose-soft space-y-4">
+                    <div class="flex text-rose-accent text-xs gap-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-ink/90 leading-relaxed italic">
+                        "She styled my wedding hair and my bridesmaids in Congo Town. Punctual, sweet, and made me feel like absolute royalty."
+                    </p>
+                    <div class="pt-3 border-t border-blue-soft flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-ink text-white font-serif font-bold flex items-center justify-center text-sm">E</div>
+                        <div>
+                            <h4 class="font-semibold text-xs text-ink">Evelyn T. Cooper</h4>
+                            <p class="text-[11px] text-slate">Paynesville, Liberia</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Appointment Booking & Congo Town Contact Section -->
+    <section id="booking" class="py-16 sm:py-24 bg-gradient-to-br from-rose-soft/70 via-white to-blue-soft/70 border-t border-blue-soft">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                <!-- Left Contact Info Card -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="space-y-3">
+                        <span class="text-xs uppercase tracking-[0.25em] text-blue-accent font-bold">Reserve Your Chair or Order</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-ink">Book With Princess LT Scott</h2>
+                        <p class="text-sm text-slate leading-relaxed">
+                            Ready for a fresh install, custom wig order, or consultation? Fill out the form or reach out directly via call or WhatsApp.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <!-- Congo Town Location Card -->
+                        <div class="flex items-start gap-4 p-5 rounded-2xl bg-white/90 border border-rose-soft shadow-sm">
+                            <div class="w-11 h-11 rounded-full bg-rose-soft text-rose-accent flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-ink text-sm">Studio Location</h3>
+                                <p class="text-sm text-slate mt-0.5">Congo Town, Monrovia, Liberia</p>
+                                <p class="text-xs text-rose-accent font-medium mt-1">Exact landmark shared upon booking confirmation</p>
+                            </div>
+                        </div>
+
+                        <!-- Phone / WhatsApp Card -->
+                        <div class="flex items-start gap-4 p-5 rounded-2xl bg-white/90 border border-blue-soft shadow-sm">
+                            <div class="w-11 h-11 rounded-full bg-blue-soft text-blue-accent flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="w-full">
+                                <h3 class="font-semibold text-ink text-sm">Direct Phone & WhatsApp</h3>
+                                <div class="flex items-center justify-between mt-1">
+                                    <a href="tel:0880725140" class="text-lg font-bold text-ink hover:text-blue-accent transition-colors">0880725140</a>
+                                    <button type="button" id="copy-phone-btn" class="text-xs bg-blue-airy hover:bg-blue-soft text-blue-accent px-3 py-1.5 rounded-full font-semibold transition-colors">
+                                        <i class="fa-regular fa-copy mr-1"></i> Copy
+                                    </button>
+                                </div>
+                                <a href="https://wa.me/231880725140" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-green-600 hover:underline mt-2">
+                                    <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp (+231 880 725 140) →
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Business Hours Card -->
+                        <div class="flex items-start gap-4 p-5 rounded-2xl bg-white/90 border border-rose-soft shadow-sm">
+                            <div class="w-11 h-11 rounded-full bg-rose-soft text-rose-accent flex items-center justify-center shrink-0">
+                                <i class="fa-regular fa-clock"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-ink text-sm">Salon & Order Hours</h3>
+                                <ul class="text-xs text-slate space-y-1 mt-1.5">
+                                    <li><span class="font-semibold text-ink">Mon – Sat:</span> 9:00 AM – 7:00 PM</li>
+                                    <li><span class="font-semibold text-ink">Sunday:</span> By Bridal / VIP Appointment Only</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Interactive Booking Form -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white p-6 sm:p-10 rounded-3xl border border-blue-soft shadow-xl">
+                        <h3 class="font-serif text-2xl sm:text-3xl font-bold text-ink mb-2">Appointment & Hair Order Form</h3>
+                        <p class="text-xs sm:text-sm text-slate mb-6">Complete your details below to confirm on-screen or send straight to WhatsApp.</p>
+
+                        <!-- Inline Validation Alert Box -->
+                        <div id="form-error" class="hidden mb-5 p-4 rounded-2xl bg-red-50 border border-red-200 text-red-700 text-xs sm:text-sm flex items-center gap-2.5">
+                            <i class="fa-solid fa-circle-exclamation text-red-500"></i>
+                            <span id="form-error-text">Please complete all required fields.</span>
+                        </div>
+
+                        <form id="booking-form" class="space-y-5" novalidate>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="client-name" class="block text-xs font-semibold uppercase tracking-wider text-slate mb-1.5">Full Name *</label>
+                                    <input type="text" id="client-name" required placeholder="e.g. Comfort Kollie" class="w-full px-4 py-3 rounded-xl bg-rose-blush/50 border border-rose-soft focus:border-rose-accent focus:bg-white focus:outline-none text-sm text-ink">
+                                </div>
+                                <div>
+                                    <label for="client-phone" class="block text-xs font-semibold uppercase tracking-wider text-slate mb-1.5">Phone / WhatsApp Number *</label>
+                                    <input type="tel" id="client-phone" required placeholder="e.g. 0880 000 000" class="w-full px-4 py-3 rounded-xl bg-blue-airy/50 border border-blue-soft focus:border-blue-accent focus:bg-white focus:outline-none text-sm text-ink">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="service-select" class="block text-xs font-semibold uppercase tracking-wider text-slate mb-1.5">Select Service or Hair *</label>
+                                    <select id="service-select" required class="w-full px-4 py-3 rounded-xl bg-blue-airy/50 border border-blue-soft focus:border-blue-accent focus:bg-white focus:outline-none text-sm text-ink">
+                                        <option value="">-- Choose an Option --</option>
+                                        <option value="HD Lace Frontal Wig Install">HD Lace Frontal Wig Install ($45)</option>
+                                        <option value="Raw Virgin Bundles (3 Bundles + Closure)">Raw Virgin Bundles & Closure ($180+)</option>
+                                        <option value="Custom Glueless Wig Unit">Custom Glueless Wig Unit ($220+)</option>
+                                        <option value="Luxury Silk Press & Steam Treatment">Luxury Silk Press & Steam Treatment ($35)</option>
+                                        <option value="Boho Knotless Braids">Boho Knotless Braids ($65)</option>
+                                        <option value="Bridal & Event VIP Styling">Bridal & Event VIP Styling ($120+)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="booking-date" class="block text-xs font-semibold uppercase tracking-wider text-slate mb-1.5">Preferred Date *</label>
+                                    <input type="date" id="booking-date" required class="w-full px-4 py-3 rounded-xl bg-rose-blush/50 border border-rose-soft focus:border-rose-accent focus:bg-white focus:outline-none text-sm text-ink">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <div>
+                                    <label for="booking-time" class="block text-xs font-semibold uppercase tracking-wider text-slate mb-1.5">Preferred Time</label>
+                                    <select id="booking-time" class="w-full px-4 py-3 rounded-xl bg-rose-blush/50 border border-rose-soft focus:border-rose-accent focus:bg-white focus:outline-none text-sm text-ink">
+                                        <option value="Morning (9:00 AM - 12:00 PM)">Morning (9:00 AM – 12:00 PM)</option>
+                                        <option value="Afternoon (12:00 PM - 4:00 PM)">Afternoon (12:00 PM – 4:00 PM)</option>
+                                        <option value="Evening (4:00 PM - 7:00 PM)">Evening (4:00 PM – 7:00 PM)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label for="service-type" class="block text-xs font-semibold uppercase tracking-wider text-slate mb-1.5">Appointment Type</label>
+                                    <select id="service-type" class="w-full px-4 py-3 rounded-xl bg-blue-airy/50 border border-blue-soft focus:border-blue-accent focus:bg-white focus:outline-none text-sm text-ink">
+                                        <option value="Congo Town Studio Visit">Congo Town Studio Visit</option>
+                                        <option value="Hair Delivery within Monrovia">Hair Delivery within Monrovia</option>
+                                        <option value="Home Service (VIP)">Home Service (VIP)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="client-notes" class="block text-xs font-semibold uppercase tracking-wider text-slate mb-1.5">Hair Length, Texture, or Special Notes</label>
+                                <textarea id="client-notes" rows="3" placeholder="Tell Princess your desired inches (e.g. 22 inches), texture (Bone Straight, Body Wave, Deep Curly), or styling notes..." class="w-full px-4 py-3 rounded-xl bg-gradient-to-r from-rose-blush/40 to-blue-airy/40 border border-rose-soft focus:border-blue-accent focus:bg-white focus:outline-none text-sm text-ink"></textarea>
+                            </div>
+
+                            <!-- Dual Action Submit Buttons -->
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                                <button type="button" id="whatsapp-submit-btn" class="w-full py-3.5 px-6 rounded-full bg-blue-accent hover:bg-blue-700 text-white font-semibold text-sm shadow-lg transition-all flex items-center justify-center gap-2">
+                                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                                    <span>Send via WhatsApp</span>
+                                </button>
+                                <button type="submit" class="w-full py-3.5 px-6 rounded-full bg-rose-accent hover:bg-pink-700 text-white font-semibold text-sm shadow-md transition-all flex items-center justify-center gap-2">
+                                    <i class="fa-regular fa-calendar-check"></i>
+                                    <span>Confirm Booking Here</span>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Confirmation Modal -->
+    <div id="confirmation-modal" class="fixed inset-0 z-50 hidden bg-ink/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true">
+        <div class="bg-white max-w-md w-full rounded-3xl p-8 text-center shadow-2xl border border-rose-soft space-y-5">
+            <div class="w-16 h-16 rounded-full bg-gradient-to-tr from-rose-soft to-blue-soft text-blue-accent mx-auto flex items-center justify-center text-2xl">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <h3 class="font-serif text-3xl font-bold text-ink">Booking Received!</h3>
+            <p id="confirmation-summary" class="text-sm text-slate leading-relaxed"></p>
+            <div class="bg-rose-blush p-4 rounded-2xl border border-rose-soft text-xs text-ink">
+                Need immediate assistance? Call or WhatsApp Princess LT Scott directly at <strong class="text-rose-accent">0880725140</strong>.
+            </div>
+            <div class="flex flex-col gap-2.5 pt-2">
+                <a id="modal-whatsapp-link" href="https://wa.me/231880725140" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-full bg-gradient-to-r from-rose-accent to-blue-accent text-white text-sm font-semibold flex items-center justify-center gap-2 shadow-md">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Also Send Copy on WhatsApp
+                </a>
+                <button id="close-confirmation-btn" class="w-full py-2.5 rounded-full bg-blue-airy hover:bg-blue-soft text-ink text-xs font-semibold">
+                    Done
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Quick WhatsApp Button -->
+    <a href="https://wa.me/231880725140?text=Hello%20Princess%20LT%20Scott!%20I%20visited%20your%20website%20and%20would%20like%20to%20book%20or%20order%20hair." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-30 bg-gradient-to-r from-rose-accent to-blue-accent text-white px-4 py-3 rounded-full shadow-2xl flex items-center gap-2.5 transition-transform hover:scale-105">
+        <i class="fa-brands fa-whatsapp text-xl"></i>
+        <span class="text-xs font-semibold hidden sm:inline">0880725140</span>
+    </a>
+
+    <!-- Footer -->
+    <footer class="bg-ink text-white pt-14 pb-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-white/10">
+                <!-- Brand Column -->
+                <div class="md:col-span-5 space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-tr from-rose-accent to-blue-accent flex items-center justify-center text-white font-serif text-xl font-bold">
+                            P
+                        </div>
+                        <div>
+                            <span class="block font-serif text-2xl font-bold text-white leading-none">Princess LT Scott</span>
+                            <span class="block text-[10px] uppercase tracking-[0.25em] text-rose-soft font-semibold mt-0.5">Hair Boutique & Studio</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-blue-soft/80 max-w-sm leading-relaxed">
+                        Premium raw virgin hair extensions, custom lace wigs, and luxury hairstyling in Congo Town, Monrovia, Liberia.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="md:col-span-3 space-y-3">
+                    <h4 class="font-serif text-lg font-bold text-rose-soft">Quick Links</h4>
+                    <ul class="space-y-2 text-sm text-blue-soft/80">
+                        <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-white transition-colors">About Princess</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Hair & Services</a></li>
+                        <li><a href="#showcase" class="hover:text-white transition-colors">Signature & Reviews</a></li>
+                        <li><a href="#booking" class="hover:text-white transition-colors">Book Appointment</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="md:col-span-4 space-y-3">
+                    <h4 class="font-serif text-lg font-bold text-rose-soft">Contact & Location</h4>
+                    <ul class="space-y-2.5 text-sm text-blue-soft/80">
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-location-dot text-rose-accent"></i>
+                            <span>Congo Town, Monrovia, Liberia</span>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-solid fa-phone text-blue-accent"></i>
+                            <a href="tel:0880725140" class="hover:text-white font-semibold">0880725140</a>
+                        </li>
+                        <li class="flex items-center gap-2.5">
+                            <i class="fa-brands fa-whatsapp text-green-400"></i>
+                            <a href="https://wa.me/231880725140" target="_blank" rel="noopener noreferrer" class="hover:text-white">WhatsApp: +231 880 725 140</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-blue-soft/60 gap-4">
+                <p>&copy; <span id="year"></span> Princess LT Scott Hair Business. All rights reserved.</p>
+                <p>Congo Town, Monrovia, Liberia.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification for Clipboard Copy -->
+    <div id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 hidden bg-ink text-white border border-rose-soft px-5 py-2.5 rounded-full text-xs font-semibold shadow-xl">
+        Phone number 0880725140 copied!
+    </div>
+
+    <script>
+        // Icon-driven Services & Hair Boutique Data (No heavy photo grid)
+        const servicesData = [
+            {
+                id: 1,
+                category: 'wigs',
+                categoryLabel: 'Luxury Wigs & Bundles',
+                icon: 'fa-solid fa-wand-magic-sparkles',
+                accent: 'rose',
+                title: 'HD Lace Frontal Wig Install',
+                price: '$45',
+                duration: '2 Hours',
+                selectValue: 'HD Lace Frontal Wig Install',
+                description: 'Seamless hairline customization, knot bleaching, braid-down, and invisible HD lace melt with precision styling.'
+            },
+            {
+                id: 2,
+                category: 'wigs',
+                categoryLabel: 'Luxury Wigs & Bundles',
+                icon: 'fa-solid fa-crown',
+                accent: 'blue',
+                title: 'Raw Virgin Bundles (3 Bundles + Closure)',
+                price: '$180+',
+                duration: '14" – 30" Available',
+                selectValue: 'Raw Virgin Bundles (3 Bundles + Closure)',
+                description: 'Double-drawn, 100% unprocessed human hair in Bone Straight, Body Wave, or Deep Curly. Full from root to tip.'
+            },
+            {
+                id: 3,
+                category: 'wigs',
+                categoryLabel: 'Luxury Wigs & Bundles',
+                icon: 'fa-solid fa-sparkles',
+                accent: 'rose',
+                title: 'Custom Glueless Wig Unit',
+                price: '$220+',
+                duration: 'Ready-to-Wear',
+                selectValue: 'Custom Glueless Wig Unit',
+                description: 'Machine-sewn custom wig tailored to your exact head measurements with an adjustable elastic band for zero-glue wear.'
+            },
+            {
+                id: 4,
+                category: 'styling',
+                categoryLabel: 'Braids & Silk Press',
+                icon: 'fa-solid fa-wind',
+                accent: 'blue',
+                title: 'Luxury Silk Press & Steam Treatment',
+                price: '$35',
+                duration: '90 Mins',
+                selectValue: 'Luxury Silk Press & Steam Treatment',
+                description: 'Deep hydrating steam mask, blowout, and ceramic silk press for mirror-like shine and movement on natural hair.'
+            },
+            {
+                id: 5,
+                category: 'styling',
+                categoryLabel: 'Braids & Silk Press',
+                icon: 'fa-solid fa-feather-pointed',
+                accent: 'rose',
+                title: 'Boho Knotless Braids',
+                price: '$65',
+                duration: '4 Hours',
+                selectValue: 'Boho Knotless Braids',
+                description: 'Tension-free, lightweight waist-length knotless braids accented with soft human hair curls.'
+            },
+            {
+                id: 6,
+                category: 'bridal',
+                categoryLabel: 'Bridal & Event Hair',
+                icon: 'fa-solid fa-gem',
+                accent: 'blue',
+                title: 'Bridal & Event VIP Styling',
+                price: '$120+',
+                duration: 'VIP Package',
+                selectValue: 'Bridal & Event VIP Styling',
+                description: 'Red-carpet Hollywood waves, sculpted bridal updos, or half-up half-down glam for weddings and graduations.'
+            }
+        ];
+
+        // DOM Elements
+        const servicesGrid = document.getElementById('services-grid');
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const serviceSelect = document.getElementById('service-select');
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        // Set current year in footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Set minimum date on booking input to today
+        const todayStr = new Date().toISOString().split('T')[0];
+        document.getElementById('booking-date').setAttribute('min', todayStr);
+
+        // Mobile Menu Toggle
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            mobileMenu.classList.toggle('hidden');
+            menuIcon.className = isHidden ? 'fa-solid fa-xmark text-xl' : 'fa-solid fa-bars text-xl';
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.className = 'fa-solid fa-bars text-xl';
+            });
+        });
+
+        // Render Minimalist Icon-Based Services Cards
+        function renderServices(filter = 'all') {
+            const filtered = filter === 'all' 
+                ? servicesData 
+                : servicesData.filter(item => item.category === filter);
+
+            servicesGrid.innerHTML = filtered.map(service => {
+                const isRose = service.accent === 'rose';
+                const cardBg = isRose 
+                    ? 'bg-gradient-to-br from-rose-blush/90 via-white to-white border-rose-soft hover:border-rose-accent/50' 
+                    : 'bg-gradient-to-br from-blue-airy/90 via-white to-white border-blue-soft hover:border-blue-accent/50';
+                const iconBadge = isRose 
+                    ? 'bg-rose-soft text-rose-accent' 
+                    : 'bg-blue-soft text-blue-accent';
+                const tagText = isRose ? 'text-rose-accent' : 'text-blue-accent';
+
+                return `
+                    <div class="rounded-3xl p-6 sm:p-7 border shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between ${cardBg}">
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <div class="w-12 h-12 rounded-2xl ${iconBadge} flex items-center justify-center text-lg">
+                                    <i class="${service.icon}"></i>
+                                </div>
+                                <span class="font-serif text-2xl font-bold text-ink bg-white px-3.5 py-1 rounded-full border border-slate/10 shadow-xs">
+                                    ${service.price}
+                                </span>
+                            </div>
+                            <div class="flex items-center justify-between text-[11px] font-semibold">
+                                <span class="uppercase tracking-wider ${tagText}">${service.categoryLabel}</span>
+                                <span class="text-slate"><i class="fa-regular fa-clock mr-1"></i>${service.duration}</span>
+                            </div>
+                            <h3 class="font-serif text-2xl font-bold text-ink leading-snug">${service.title}</h3>
+                            <p class="text-xs sm:text-sm text-slate leading-relaxed">${service.description}</p>
+                        </div>
+                        <div class="pt-6 mt-4 border-t border-slate/10">
+                            <button 
+                                type="button"
+                                onclick="selectServiceAndScroll('${service.selectValue}')"
+                                class="w-full py-3 px-5 rounded-full bg-white hover:bg-gradient-to-r hover:from-rose-accent hover:to-blue-accent text-ink hover:text-white border border-slate/15 text-xs sm:text-sm font-semibold transition-all flex items-center justify-center gap-2 shadow-xs"
+                            >
+                                <span>Book This Style</span>
+                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // Filter Button Click Handler
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-gradient-to-r', 'from-rose-accent', 'to-blue-accent', 'text-white', 'shadow-md');
+                    b.classList.add('bg-white', 'text-slate', 'border', 'border-rose-soft');
+                });
+                btn.classList.add('bg-gradient-to-r', 'from-rose-accent', 'to-blue-accent', 'text-white', 'shadow-md');
+                btn.classList.remove('bg-white', 'text-slate', 'border', 'border-rose-soft', 'border-blue-soft');
+                renderServices(btn.dataset.filter);
+            });
+        });
+
+        // Pre-fill Booking Form and Scroll Smoothly
+        window.selectServiceAndScroll = function(serviceName) {
+            serviceSelect.value = serviceName;
+            const bookingSection = document.getElementById('booking');
+            bookingSection.scrollIntoView({ behavior: 'smooth' });
+            serviceSelect.classList.add('ring-2', 'ring-rose-accent');
+            setTimeout(() => serviceSelect.classList.remove('ring-2', 'ring-rose-accent'), 1800);
+        };
+
+        // Copy Phone Number Helper
+        function copyPhoneNumber() {
+            const tempInput = document.createElement('input');
+            tempInput.value = '0880725140';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                const toast = document.getElementById('toast');
+                toast.classList.remove('hidden');
+                setTimeout(() => toast.classList.add('hidden'), 2500);
+            } catch (err) {
+                console.error('Copy failed', err);
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        document.getElementById('copy-phone-btn').addEventListener('click', copyPhoneNumber);
+        document.getElementById('hero-copy-btn').addEventListener('click', copyPhoneNumber);
+
+        // Booking Form Validation & Submission
+        const bookingForm = document.getElementById('booking-form');
+        const formError = document.getElementById('form-error');
+        const formErrorText = document.getElementById('form-error-text');
+        const confirmationModal = document.getElementById('confirmation-modal');
+        const confirmationSummary = document.getElementById('confirmation-summary');
+        const modalWhatsappLink = document.getElementById('modal-whatsapp-link');
+
+        function validateAndGetBookingData() {
+            const name = document.getElementById('client-name').value.trim();
+            const phone = document.getElementById('client-phone').value.trim();
+            const service = document.getElementById('service-select').value;
+            const date = document.getElementById('booking-date').value;
+            const time = document.getElementById('booking-time').value;
+            const type = document.getElementById('service-type').value;
+            const notes = document.getElementById('client-notes').value.trim();
+
+            if (!name || !phone || !service || !date) {
+                formErrorText.textContent = 'Please fill in your Name, Phone Number, Service/Hair selection, and Preferred Date.';
+                formError.classList.remove('hidden');
+                return null;
+            }
+
+            formError.classList.add('hidden');
+            return { name, phone, service, date, time, type, notes };
+        }
+
+        function buildWhatsAppUrl(data) {
+            const message = `Hello Princess LT Scott! 👑\n\nI would like to book/order:\n• *Name:* ${data.name}\n• *Phone:* ${data.phone}\n• *Service/Hair:* ${data.service}\n• *Date:* ${data.date}\n• *Time:* ${data.time}\n• *Option:* ${data.type}${data.notes ? `\n• *Notes:* ${data.notes}` : ''}`;
+            return `https://wa.me/231880725140?text=${encodeURIComponent(message)}`;
+        }
+
+        // Direct WhatsApp Submit Button
+        document.getElementById('whatsapp-submit-btn').addEventListener('click', () => {
+            const data = validateAndGetBookingData();
+            if (!data) return;
+            window.open(buildWhatsAppUrl(data), '_blank', 'noopener,noreferrer');
+        });
+
+        // Standard Form Submit (On-Screen Confirmation Modal)
+        bookingForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const data = validateAndGetBookingData();
+            if (!data) return;
+
+            confirmationSummary.innerHTML = `Thank you, <strong>${data.name}</strong>! Your request for <strong>${data.service}</strong> on <strong>${data.date}</strong> (${data.time}) at our Congo Town studio has been logged.`;
+            modalWhatsappLink.href = buildWhatsAppUrl(data);
+            confirmationModal.classList.remove('hidden');
+            bookingForm.reset();
+        });
+
+        document.getElementById('close-confirmation-btn').addEventListener('click', () => {
+            confirmationModal.classList.add('hidden');
+        });
+
+        // Initial Render
+        renderServices();
+    </script>
+</body>
+</html>

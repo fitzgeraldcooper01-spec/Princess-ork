@@ -1,0 +1,822 @@
+!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Princess LT Scott | Luxury Virgin Hair & Styling</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cormorant Garamond for luxury headings & Inter for clean body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Cormorant Garamond', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            cream: '#FDFBF7',
+                            sand: '#F5EFE6',
+                            gold: '#C69C6D',
+                            goldDark: '#A87F51',
+                            espresso: '#1E1916',
+                            charcoal: '#2C2521',
+                            taupe: '#786D65'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-brand-cream text-brand-espresso font-sans antialiased selection:bg-brand-gold selection:text-white overflow-x-hidden">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-brand-espresso text-brand-cream text-xs sm:text-sm py-2.5 px-4 text-center tracking-wide">
+        <span>✨ Crown Yourself in Luxury — Direct Orders & Appointments with <strong>Princess LT Scott</strong>: </span>
+        <a href="tel:0880725140" class="underline text-brand-gold hover:text-white font-medium transition ml-1">0880725140</a>
+    </div>
+
+    <!-- Responsive Sticky Navigation Bar (5 Links) -->
+    <header id="navbar" class="sticky top-0 z-40 bg-brand-cream/95 backdrop-blur-md border-b border-brand-gold/20 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Brand Logo / Name -->
+                <a href="#home" class="flex items-center space-x-2.5 group">
+                    <div class="w-10 h-10 rounded-full bg-brand-espresso text-brand-gold flex items-center justify-center font-serif text-xl font-bold tracking-wider group-hover:bg-brand-gold group-hover:text-brand-espresso transition duration-300">
+                        PS
+                    </div>
+                    <div>
+                        <span class="font-serif text-2xl font-bold tracking-tight text-brand-espresso block leading-none">Princess LT Scott</span>
+                        <span class="text-[10px] uppercase tracking-[0.25em] text-brand-taupe font-medium">Luxury Hair Studio</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links (5 Links) -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-sm font-medium text-brand-espresso hover:text-brand-gold transition">Home</a>
+                    <a href="#collections" class="text-sm font-medium text-brand-espresso hover:text-brand-gold transition">Hair Collections</a>
+                    <a href="#services" class="text-sm font-medium text-brand-espresso hover:text-brand-gold transition">Services</a>
+                    <a href="#about" class="text-sm font-medium text-brand-espresso hover:text-brand-gold transition">About Us</a>
+                    <a href="#contact" class="text-sm font-medium text-brand-espresso hover:text-brand-gold transition">Contact</a>
+                </nav>
+
+                <!-- Desktop Call / Book Action -->
+                <div class="hidden md:flex items-center space-x-3">
+                    <button onclick="openBookingModal('General Consultation')" class="px-5 py-2.5 rounded-full bg-brand-espresso text-brand-cream text-sm font-medium hover:bg-brand-gold hover:text-brand-espresso transition duration-300 shadow-sm cursor-pointer">
+                        Book Appointment
+                    </button>
+                </div>
+
+                <!-- Mobile Hamburger Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="p-3 rounded-xl text-brand-espresso hover:bg-brand-sand focus:outline-none transition">
+                        <i data-lucide="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-cream border-b border-brand-gold/20 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#home" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-brand-espresso hover:bg-brand-sand">Home</a>
+            <a href="#collections" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-brand-espresso hover:bg-brand-sand">Hair Collections</a>
+            <a href="#services" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-brand-espresso hover:bg-brand-sand">Services</a>
+            <a href="#about" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-brand-espresso hover:bg-brand-sand">About Us</a>
+            <a href="#contact" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-brand-espresso hover:bg-brand-sand">Contact</a>
+            <div class="pt-3 border-t border-brand-gold/20 flex flex-col gap-2">
+                <a href="tel:0880725140" class="w-full py-3 rounded-xl border border-brand-espresso text-center text-sm font-semibold text-brand-espresso">
+                    Call: 0880725140
+                </a>
+                <button onclick="openBookingModal('General Consultation')" class="w-full py-3 rounded-xl bg-brand-espresso text-brand-cream text-center text-sm font-semibold">
+                    Book Styling / Order Hair
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative overflow-hidden py-14 sm:py-20 lg:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Hero Left Content -->
+                <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-brand-sand border border-brand-gold/30 text-brand-goldDark text-xs font-semibold uppercase tracking-widest">
+                        <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                        <span>100% Raw & Virgin Luxury Hair</span>
+                    </div>
+                    
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-brand-espresso leading-[1.12]">
+                        Unveil Your Royal Crown with <span class="italic text-brand-goldDark">Princess LT Scott</span>
+                    </h1>
+                    
+                    <p class="text-brand-taupe text-base sm:text-lg max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                        Elevate your beauty with silky, tangle-free human hair wigs, raw bundles, HD lace frontals, and bespoke salon installations crafted for confidence and timeless elegance.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#collections" class="w-full sm:w-auto px-8 py-4 rounded-full bg-brand-espresso text-brand-cream font-medium text-sm tracking-wide hover:bg-brand-gold hover:text-brand-espresso transition duration-300 shadow-md text-center">
+                            Explore Hair Collections
+                        </a>
+                        <a href="tel:0880725140" class="w-full sm:w-auto px-8 py-4 rounded-full bg-brand-sand text-brand-espresso border border-brand-gold/40 font-medium text-sm tracking-wide hover:bg-brand-gold/20 transition duration-300 flex items-center justify-center gap-2">
+                            <i data-lucide="phone-call" class="w-4 h-4 text-brand-goldDark"></i>
+                            <span>Call 0880725140</span>
+                        </a>
+                    </div>
+
+                    <!-- Trust Metrics -->
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-brand-gold/20 max-w-md mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-serif text-2xl sm:text-3xl font-bold text-brand-espresso">100%</p>
+                            <p class="text-xs text-brand-taupe">Virgin Human Hair</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl sm:text-3xl font-bold text-brand-espresso">3+ Yrs</p>
+                            <p class="text-xs text-brand-taupe">Longevity Guarantee</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl sm:text-3xl font-bold text-brand-espresso">500+</p>
+                            <p class="text-xs text-brand-taupe">Crowned Queens</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Right Visual -->
+                <div class="lg:col-span-6 relative">
+                    <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white aspect-[4/5] max-w-md mx-auto">
+                        <img 
+                            src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=900&q=80" 
+                            onerror="this.onerror=null;this.src='https://placehold.co/800x1000/2C2521/FDFBF7?text=Princess+LT+Scott+Luxury+Hair';" 
+                            alt="Luxury Silk Hair Styling by Princess LT Scott" 
+                            class="w-full h-full object-cover"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-brand-espresso/70 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-6 left-6 right-6 p-5 rounded-2xl bg-brand-cream/95 backdrop-blur-md shadow-lg">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <p class="text-xs uppercase tracking-widest text-brand-goldDark font-semibold">Signature Collection</p>
+                                    <p class="font-serif text-xl font-bold text-brand-espresso">Royal Bone Straight HD Unit</p>
+                                </div>
+                                <button onclick="openBookingModal('Royal Bone Straight HD Unit')" class="p-3 rounded-full bg-brand-espresso text-brand-gold hover:bg-brand-gold hover:text-brand-espresso transition cursor-pointer" title="Inquire Now">
+                                    <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Wigs & Hair Bundles Showcase (Interactive Filtering + Quick View) -->
+    <section id="collections" class="py-20 bg-brand-sand/60 border-y border-brand-gold/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Heading -->
+            <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+                <span class="text-xs uppercase tracking-[0.25em] text-brand-goldDark font-semibold">Curated Excellence</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-brand-espresso">Signature Hair Collections</h2>
+                <p class="text-brand-taupe text-sm sm:text-base">
+                    Browse our hand-selected raw bundles, HD lace wigs, and luxury closures. Filter by texture or click any piece to inspect details and reserve yours directly with Princess LT Scott.
+                </p>
+            </div>
+
+            <!-- Interactive Category Filter Buttons -->
+            <div class="flex flex-wrap justify-center gap-2.5 sm:gap-3 mb-12" id="filter-buttons">
+                <button data-filter="all" class="filter-btn active px-6 py-2.5 rounded-full text-sm font-medium bg-brand-espresso text-brand-cream shadow-sm transition cursor-pointer">
+                    All Collections
+                </button>
+                <button data-filter="wigs" class="filter-btn px-6 py-2.5 rounded-full text-sm font-medium bg-white text-brand-espresso border border-brand-gold/30 hover:border-brand-espresso transition cursor-pointer">
+                    HD Lace Wigs
+                </button>
+                <button data-filter="bundles" class="filter-btn px-6 py-2.5 rounded-full text-sm font-medium bg-white text-brand-espresso border border-brand-gold/30 hover:border-brand-espresso transition cursor-pointer">
+                    Raw Bundles
+                </button>
+                <button data-filter="frontals" class="filter-btn px-6 py-2.5 rounded-full text-sm font-medium bg-white text-brand-espresso border border-brand-gold/30 hover:border-brand-espresso transition cursor-pointer">
+                    Closures & Frontals
+                </button>
+            </div>
+
+            <!-- Product Grid (Rendered dynamically via JavaScript) -->
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Cards injected by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Salon & Hair Services Section -->
+    <section id="services" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
+                <div class="max-w-2xl space-y-3">
+                    <span class="text-xs uppercase tracking-[0.25em] text-brand-goldDark font-semibold">Bespoke Beauty Care</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-bold text-brand-espresso">Luxury Hair Services</h2>
+                    <p class="text-brand-taupe text-sm sm:text-base">
+                        Beyond supplying premium hair, Princess LT Scott offers flawless installations, custom coloring, and revitalizing wig treatments.
+                    </p>
+                </div>
+                <button onclick="openBookingModal('Salon Styling Service')" class="self-start md:self-auto px-6 py-3 rounded-full border border-brand-espresso text-brand-espresso text-sm font-medium hover:bg-brand-espresso hover:text-brand-cream transition cursor-pointer">
+                    Schedule a Session
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service 1 -->
+                <div class="p-7 rounded-3xl bg-white border border-brand-gold/20 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-brand-sand text-brand-goldDark flex items-center justify-center mb-5">
+                            <i data-lucide="crown" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-brand-espresso mb-2">Flawless Wig Install</h3>
+                        <p class="text-sm text-brand-taupe leading-relaxed mb-6">
+                            Precision braid-down, bleached knots, hairline customization, and seamless melt for an undetectable natural scalp finish.
+                        </p>
+                    </div>
+                    <button onclick="openBookingModal('Flawless Wig Install')" class="w-full py-2.5 rounded-xl bg-brand-sand text-brand-espresso text-xs font-semibold uppercase tracking-wider hover:bg-brand-espresso hover:text-brand-cream transition cursor-pointer">
+                        Book Install
+                    </button>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="p-7 rounded-3xl bg-white border border-brand-gold/20 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-brand-sand text-brand-goldDark flex items-center justify-center mb-5">
+                            <i data-lucide="scissors" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-brand-espresso mb-2">Custom Wig Making</h3>
+                        <p class="text-sm text-brand-taupe leading-relaxed mb-6">
+                            Bring your bundles or select from our royal stock for a tailored, glueless machine-stitched unit fitted to your exact head measurements.
+                        </p>
+                    </div>
+                    <button onclick="openBookingModal('Custom Wig Construction')" class="w-full py-2.5 rounded-xl bg-brand-sand text-brand-espresso text-xs font-semibold uppercase tracking-wider hover:bg-brand-espresso hover:text-brand-cream transition cursor-pointer">
+                        Request Custom Unit
+                    </button>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="p-7 rounded-3xl bg-white border border-brand-gold/20 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-brand-sand text-brand-goldDark flex items-center justify-center mb-5">
+                            <i data-lucide="palette" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-brand-espresso mb-2">Luxury Hair Coloring</h3>
+                        <p class="text-sm text-brand-taupe leading-relaxed mb-6">
+                            Rich honey blondes, dimensional highlights, or jet-black silk glossing executed safely to preserve cuticle integrity and shine.
+                        </p>
+                    </div>
+                    <button onclick="openBookingModal('Luxury Hair Coloring')" class="w-full py-2.5 rounded-xl bg-brand-sand text-brand-espresso text-xs font-semibold uppercase tracking-wider hover:bg-brand-espresso hover:text-brand-cream transition cursor-pointer">
+                        Book Coloring
+                    </button>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="p-7 rounded-3xl bg-white border border-brand-gold/20 shadow-sm hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-2xl bg-brand-sand text-brand-goldDark flex items-center justify-center mb-5">
+                            <i data-lucide="sparkles" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-brand-espresso mb-2">Wig Spa & Revamp</h3>
+                        <p class="text-sm text-brand-taupe leading-relaxed mb-6">
+                            Deep hydration steam therapy, lace deep-cleanse, elastic band replacement, and silk press or wand curl restyling.
+                        </p>
+                    </div>
+                    <button onclick="openBookingModal('Wig Spa & Revamp')" class="w-full py-2.5 rounded-xl bg-brand-sand text-brand-espresso text-xs font-semibold uppercase tracking-wider hover:bg-brand-espresso hover:text-brand-cream transition cursor-pointer">
+                        Book Wig Spa
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-brand-espresso text-brand-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5">
+                    <div class="rounded-3xl overflow-hidden border-2 border-brand-gold/30 shadow-2xl aspect-[4/4]">
+                        <img 
+                            src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=800&q=80" 
+                            onerror="this.onerror=null;this.src='https://placehold.co/800x800/3D332D/C69C6D?text=Princess+LT+Scott';" 
+                            alt="Princess LT Scott Hair Brand" 
+                            class="w-full h-full object-cover"
+                        >
+                    </div>
+                </div>
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="text-xs uppercase tracking-[0.25em] text-brand-gold font-semibold">Our Story & Promise</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight">
+                        Founded by <span class="text-brand-gold italic">Princess LT Scott</span> for Women Who Demand Excellence
+                    </h2>
+                    <p class="text-brand-sand/80 text-base leading-relaxed">
+                        At Princess LT Scott Luxury Hair, we believe a woman's hair is her ultimate crown. Frustrated by synthetic blends and short-lived extensions, Princess LT Scott set out to source authentic, double-drawn virgin hair that holds curls effortlessly, straightens like silk, and stays soft wash after wash.
+                    </p>
+                    <p class="text-brand-sand/80 text-base leading-relaxed">
+                        Every bundle and lace unit is personally inspected for fullness from root to tip—ensuring you step into every room with effortless grace and confidence.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="flex items-start space-x-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-brand-gold shrink-0 mt-0.5"></i>
+                            <span class="text-sm text-brand-sand">Zero shedding, zero matting, 100% cuticle aligned</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-brand-gold shrink-0 mt-0.5"></i>
+                            <span class="text-sm text-brand-sand">Personalized consultations via call or WhatsApp</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-brand-gold shrink-0 mt-0.5"></i>
+                            <span class="text-sm text-brand-sand">Fast local delivery & in-studio pickup available</span>
+                        </div>
+                        <div class="flex items-start space-x-3">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-brand-gold shrink-0 mt-0.5"></i>
+                            <span class="text-sm text-brand-sand">Can be bleached up to #613 blonde safely</span>
+                        </div>
+                    </div>
+
+                    <div class="pt-4">
+                        <a href="tel:0880725140" class="inline-flex items-center space-x-3 px-7 py-3.5 rounded-full bg-brand-gold text-brand-espresso font-semibold text-sm hover:bg-white transition">
+                            <i data-lucide="phone" class="w-4 h-4"></i>
+                            <span>Speak Directly with Princess: 0880725140</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Testimonials -->
+    <section class="py-20 bg-brand-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14 space-y-3">
+                <span class="text-xs uppercase tracking-[0.25em] text-brand-goldDark font-semibold">Client Love</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-brand-espresso">What Our Queens Say</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="p-8 rounded-3xl bg-white border border-brand-gold/20 shadow-sm space-y-4">
+                    <div class="flex text-brand-gold">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-brand-charcoal text-sm leading-relaxed italic">
+                        "I ordered the 26-inch Bone Straight HD Wig from Princess LT Scott and it is hands down the softest hair I have ever owned. Zero tangling even after months of wear!"
+                    </p>
+                    <div class="pt-2 border-t border-brand-sand">
+                        <p class="font-serif text-lg font-bold text-brand-espresso">Makayla T.</p>
+                        <p class="text-xs text-brand-taupe">Verified Wig Buyer</p>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="p-8 rounded-3xl bg-white border border-brand-gold/20 shadow-sm space-y-4">
+                    <div class="flex text-brand-gold">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-brand-charcoal text-sm leading-relaxed italic">
+                        "Princess is so warm and professional. I called 0880725140 to ask about curly bundles for my birthday, and she helped me pick the exact lengths. Everyone thought it grew out of my scalp!"
+                    </p>
+                    <div class="pt-2 border-t border-brand-sand">
+                        <p class="font-serif text-lg font-bold text-brand-espresso">Comfort W.</p>
+                        <p class="text-xs text-brand-taupe">Deep Wave Bundles Client</p>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="p-8 rounded-3xl bg-white border border-brand-gold/20 shadow-sm space-y-4">
+                    <div class="flex text-brand-gold">
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    </div>
+                    <p class="text-brand-charcoal text-sm leading-relaxed italic">
+                        "The Wig Spa revamp brought my two-year-old frontal back to brand new life. Best hair plug and stylist in town without a doubt."
+                    </p>
+                    <div class="pt-2 border-t border-brand-sand">
+                        <p class="font-serif text-lg font-bold text-brand-espresso">Doris K.</p>
+                        <p class="text-xs text-brand-taupe">Regular Salon Client</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Quick Booking Footer -->
+    <footer id="contact" class="bg-brand-espresso text-brand-cream pt-20 pb-10 border-t border-brand-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 pb-16 border-b border-white/10">
+                
+                <!-- Brand & Direct Contact Card -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-11 h-11 rounded-full bg-brand-gold text-brand-espresso flex items-center justify-center font-serif text-xl font-bold">
+                            PS
+                        </div>
+                        <div>
+                            <h3 class="font-serif text-2xl font-bold text-white">Princess LT Scott</h3>
+                            <p class="text-xs uppercase tracking-[0.2em] text-brand-gold">Luxury Hair & Beauty</p>
+                        </div>
+                    </div>
+                    
+                    <p class="text-brand-sand/75 text-sm leading-relaxed">
+                        Ready to upgrade your look or reserve your luxury bundles? Reach out directly by phone, WhatsApp, or submit an instant booking request.
+                    </p>
+
+                    <!-- Highlighted Direct Contact Box -->
+                    <div class="p-6 rounded-2xl bg-brand-charcoal border border-brand-gold/30 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <p class="text-xs uppercase tracking-wider text-brand-gold font-semibold">Direct Business Line</p>
+                                <a href="tel:0880725140" class="font-serif text-3xl font-bold text-white hover:text-brand-gold transition">
+                                    0880725140
+                                </a>
+                            </div>
+                            <button onclick="copyPhoneNumber()" class="px-3.5 py-2 rounded-xl bg-white/10 hover:bg-brand-gold hover:text-brand-espresso text-xs font-medium transition flex items-center gap-1.5 cursor-pointer">
+                                <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                                <span>Copy</span>
+                            </button>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                            <a href="tel:0880725140" class="py-3 px-4 rounded-xl bg-brand-gold text-brand-espresso font-semibold text-xs uppercase tracking-wider text-center hover:bg-white transition flex items-center justify-center gap-2">
+                                <i data-lucide="phone-call" class="w-4 h-4"></i>
+                                <span>Call Now</span>
+                            </a>
+                            <a href="https://wa.me/231880725140?text=Hello%20Princess%20LT%20Scott%2C%20I%20would%20like%20to%20inquire%20about%20your%20luxury%20hair%20collection." target="_blank" rel="noopener noreferrer" class="py-3 px-4 rounded-xl bg-emerald-600 text-white font-semibold text-xs uppercase tracking-wider text-center hover:bg-emerald-500 transition flex items-center justify-center gap-2">
+                                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                                <span>WhatsApp Chat</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Navigation Links -->
+                <div class="lg:col-span-3 space-y-4">
+                    <h4 class="font-serif text-xl font-bold text-white">Quick Links</h4>
+                    <ul class="space-y-3 text-sm text-brand-sand/75">
+                        <li><a href="#home" class="hover:text-brand-gold transition">Home</a></li>
+                        <li><a href="#collections" class="hover:text-brand-gold transition">Hair Collections</a></li>
+                        <li><a href="#services" class="hover:text-brand-gold transition">Salon & Styling Services</a></li>
+                        <li><a href="#about" class="hover:text-brand-gold transition">About Princess LT Scott</a></li>
+                        <li><a href="#contact" class="hover:text-brand-gold transition">Contact & Booking</a></li>
+                    </ul>
+                    <div class="pt-4 text-xs text-brand-sand/60 space-y-1">
+                        <p class="font-semibold text-brand-gold uppercase tracking-wider">Studio Hours</p>
+                        <p>Mon – Sat: 9:00 AM – 7:00 PM</p>
+                        <p>Sunday: By VIP Appointment</p>
+                    </div>
+                </div>
+
+                <!-- Embedded Quick Inquiry / Booking Form -->
+                <div class="lg:col-span-4">
+                    <div class="p-6 sm:p-7 rounded-3xl bg-brand-charcoal border border-white/10">
+                        <h4 class="font-serif text-2xl font-bold text-white mb-1">Book or Order Online</h4>
+                        <p class="text-xs text-brand-sand/70 mb-5">Leave your details and Princess LT Scott will confirm right away.</p>
+                        
+                        <form id="footer-booking-form" class="space-y-3.5">
+                            <div>
+                                <input type="text" id="footer-name" required placeholder="Your Full Name" class="w-full px-4 py-3 rounded-xl bg-brand-espresso border border-white/15 text-sm text-white placeholder-brand-sand/40 focus:outline-none focus:border-brand-gold">
+                            </div>
+                            <div>
+                                <input type="tel" id="footer-phone" required placeholder="Your Phone / WhatsApp Number" class="w-full px-4 py-3 rounded-xl bg-brand-espresso border border-white/15 text-sm text-white placeholder-brand-sand/40 focus:outline-none focus:border-brand-gold">
+                            </div>
+                            <div>
+                                <select id="footer-interest" class="w-full px-4 py-3 rounded-xl bg-brand-espresso border border-white/15 text-sm text-white focus:outline-none focus:border-brand-gold">
+                                    <option value="HD Lace Wig Order">Order HD Lace Wig</option>
+                                    <option value="Virgin Hair Bundles">Order Virgin Hair Bundles</option>
+                                    <option value="Closures & Frontals">Order Closures & Frontals</option>
+                                    <option value="Wig Installation / Styling">Book Wig Installation / Styling</option>
+                                    <option value="Custom Consultation">Personal Hair Consultation</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="w-full py-3.5 rounded-xl bg-brand-gold text-brand-espresso font-semibold text-sm hover:bg-white transition cursor-pointer">
+                                Confirm Request
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Copyright Line -->
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-brand-sand/60">
+                <p>&copy; <span id="year"></span> Princess LT Scott Luxury Hair. All rights reserved.</p>
+                <p>Owner & Lead Stylist: <strong class="text-brand-gold">Princess LT Scott</strong> | Tel: <a href="tel:0880725140" class="underline hover:text-white">0880725140</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Quick View & Booking Modal -->
+    <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/70 backdrop-blur-sm p-4">
+        <div class="bg-brand-cream rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl border border-brand-gold/30 relative animate-[fadeIn_0.2s_ease-out]">
+            <button onclick="closeBookingModal()" aria-label="Close Modal" class="absolute top-5 right-5 p-2 rounded-full bg-brand-sand text-brand-espresso hover:bg-brand-espresso hover:text-white transition cursor-pointer">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <span class="text-xs uppercase tracking-[0.2em] text-brand-goldDark font-semibold">Princess LT Scott Concierge</span>
+            <h3 id="modal-title" class="font-serif text-3xl font-bold text-brand-espresso mt-1 mb-2">Reserve Your Hair</h3>
+            <p id="modal-subtitle" class="text-sm text-brand-taupe mb-6">
+                Complete your request below or call <a href="tel:0880725140" class="font-semibold text-brand-espresso underline">0880725140</a> for immediate assistance.
+            </p>
+
+            <form id="modal-form" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-brand-charcoal mb-1.5">Selected Item / Service</label>
+                    <input type="text" id="modal-item" readonly class="w-full px-4 py-3 rounded-xl bg-brand-sand/70 border border-brand-gold/30 text-sm font-medium text-brand-espresso">
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-brand-charcoal mb-1.5">Your Name</label>
+                        <input type="text" id="modal-client-name" required placeholder="e.g. Sarah Johnson" class="w-full px-4 py-3 rounded-xl bg-white border border-brand-gold/30 text-sm text-brand-espresso focus:outline-none focus:border-brand-espresso">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-brand-charcoal mb-1.5">Phone Number</label>
+                        <input type="tel" id="modal-client-phone" required placeholder="Your contact number" class="w-full px-4 py-3 rounded-xl bg-white border border-brand-gold/30 text-sm text-brand-espresso focus:outline-none focus:border-brand-espresso">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-brand-charcoal mb-1.5">Preferred Length / Notes (Optional)</label>
+                    <textarea id="modal-notes" rows="2" placeholder="e.g. 24 inches, 180% density, or preferred appointment date..." class="w-full px-4 py-3 rounded-xl bg-white border border-brand-gold/30 text-sm text-brand-espresso focus:outline-none focus:border-brand-espresso"></textarea>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-3 pt-2">
+                    <button type="submit" class="flex-1 py-3.5 px-5 rounded-xl bg-brand-espresso text-brand-cream font-semibold text-sm hover:bg-brand-gold hover:text-brand-espresso transition cursor-pointer">
+                        Submit Booking
+                    </button>
+                    <a id="modal-whatsapp-link" href="https://wa.me/231880725140" target="_blank" rel="noopener noreferrer" class="py-3.5 px-5 rounded-xl bg-emerald-600 text-white font-semibold text-sm text-center hover:bg-emerald-700 transition flex items-center justify-center gap-2">
+                        <i data-lucide="message-circle" class="w-4 h-4"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Custom Toast Notification Banner (Replaces alert()) -->
+    <div id="toast-notification" class="fixed bottom-6 right-6 z-50 hidden max-w-sm bg-brand-espresso text-brand-cream px-5 py-4 rounded-2xl shadow-2xl border border-brand-gold/40 flex items-start space-x-3">
+        <i data-lucide="check-circle" class="w-5 h-5 text-brand-gold shrink-0 mt-0.5"></i>
+        <div>
+            <p id="toast-title" class="text-sm font-semibold text-white">Success</p>
+            <p id="toast-message" class="text-xs text-brand-sand/85 mt-0.5 leading-relaxed"></p>
+        </div>
+    </div>
+
+    <!-- Interactive JavaScript -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Set current copyright year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Luxury Hair Products Catalog Data
+        const hairProducts = [
+            {
+                id: 1,
+                name: "Royal Bone Straight HD Wig",
+                category: "wigs",
+                tag: "Bestseller",
+                lengths: "18\" – 30\"",
+                density: "200% Full Density",
+                price: "$240 – $380",
+                description: "Silky-smooth Vietnamese bone straight virgin hair with invisible 13x4 HD Swiss lace.",
+                image: "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 2,
+                name: "Peruvian Body Wave Bundles",
+                category: "bundles",
+                tag: "3-Bundle Deal",
+                lengths: "16\" – 28\"",
+                density: "100g per Bundle",
+                price: "$165 – $260",
+                description: "Lustrous, bouncy S-waves with thick ends that hold curls effortlessly all day.",
+                image: "https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 3,
+                name: "Burmese Deep Curly HD Unit",
+                category: "wigs",
+                tag: "Glueless Ready",
+                lengths: "16\" – 26\"",
+                density: "180% Density",
+                price: "$220 – $340",
+                description: "Defined, juicy spiral curls with pre-plucked natural hairline and adjustable security strap.",
+                image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 4,
+                name: "Raw Cambodian Silky Straight",
+                category: "bundles",
+                tag: "Raw Single Donor",
+                lengths: "18\" – 32\"",
+                density: "Double Drawn",
+                price: "$190 – $310",
+                description: "Unprocessed single-donor raw hair with natural luster and unmatched 3+ year durability.",
+                image: "https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 5,
+                name: "5x5 Transparent HD Lace Closure",
+                category: "frontals",
+                tag: "Undetectable Melt",
+                lengths: "14\" – 22\"",
+                density: "150% Density",
+                price: "$85 – $130",
+                description: "Ultra-thin film HD lace closure that blends seamlessly into all skin tones.",
+                image: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80"
+            },
+            {
+                id: 6,
+                name: "Honey Blonde Highlight Bob Wig",
+                category: "wigs",
+                tag: "Custom Colored",
+                lengths: "12\" – 14\"",
+                density: "180% Density",
+                price: "$195",
+                description: "Chic blunt-cut bob custom-colored in warm #27 honey blonde highlights by Princess LT Scott.",
+                image: "https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=800&q=80"
+            }
+        ];
+
+        const productGrid = document.getElementById('product-grid');
+        const filterButtons = document.querySelectorAll('.filter-btn');
+
+        // Render Product Cards
+        function renderProducts(filter = 'all') {
+            const filtered = filter === 'all' 
+                ? hairProducts 
+                : hairProducts.filter(item => item.category === filter);
+
+            productGrid.innerHTML = filtered.map(product => `
+                <div class="group bg-white rounded-3xl overflow-hidden border border-brand-gold/20 shadow-sm hover:shadow-xl transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="relative aspect-[4/4] overflow-hidden bg-brand-sand">
+                            <img 
+                                src="${product.image}" 
+                                onerror="this.onerror=null;this.src='https://placehold.co/600x600/2C2521/FDFBF7?text=${encodeURIComponent(product.name)}';" 
+                                alt="${product.name}" 
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                            >
+                            <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-brand-espresso/90 text-brand-gold text-xs font-semibold tracking-wide">
+                                ${product.tag}
+                            </span>
+                        </div>
+                        <div class="p-6">
+                            <div class="flex justify-between items-start gap-2 mb-2">
+                                <h3 class="font-serif text-2xl font-bold text-brand-espresso leading-snug">${product.name}</h3>
+                                <span class="text-sm font-semibold text-brand-goldDark whitespace-nowrap">${product.price}</span>
+                            </div>
+                            <p class="text-xs text-brand-taupe mb-4 leading-relaxed">${product.description}</p>
+                            <div class="flex items-center gap-3 text-xs text-brand-charcoal bg-brand-sand/70 px-3.5 py-2 rounded-xl">
+                                <span><strong>Lengths:</strong> ${product.lengths}</span>
+                                <span>•</span>
+                                <span>${product.density}</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-1 flex gap-2.5">
+                        <button onclick="openBookingModal('${product.name.replace(/'/g, "\\'")}')" class="flex-1 py-3 px-4 rounded-xl bg-brand-espresso text-brand-cream text-xs font-semibold uppercase tracking-wider hover:bg-brand-gold hover:text-brand-espresso transition cursor-pointer">
+                            Order / Inquire
+                        </button>
+                        <a href="tel:0880725140" title="Call Princess LT Scott" class="p-3 rounded-xl border border-brand-gold/40 text-brand-espresso hover:bg-brand-sand transition flex items-center justify-center">
+                            <i data-lucide="phone" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            `).join('');
+
+            // Re-initialize icons for newly injected cards
+            lucide.createIcons();
+        }
+
+        // Initial render
+        renderProducts('all');
+
+        // Filter Button Click Handler
+        filterButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach(b => {
+                    b.classList.remove('active', 'bg-brand-espresso', 'text-brand-cream');
+                    b.classList.add('bg-white', 'text-brand-espresso');
+                });
+                btn.classList.add('active', 'bg-brand-espresso', 'text-brand-cream');
+                btn.classList.remove('bg-white', 'text-brand-espresso');
+                
+                renderProducts(btn.dataset.filter);
+            });
+        });
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Booking / Quick View Modal Logic
+        const bookingModal = document.getElementById('booking-modal');
+        const modalItemInput = document.getElementById('modal-item');
+        const modalWhatsappLink = document.getElementById('modal-whatsapp-link');
+
+        function openBookingModal(itemName) {
+            mobileMenu.classList.add('hidden');
+            modalItemInput.value = itemName;
+            const encodedMsg = encodeURIComponent(`Hello Princess LT Scott, I'm interested in: ${itemName}. Please share availability and details.`);
+            modalWhatsappLink.href = `https://wa.me/231880725140?text=${encodedMsg}`;
+            
+            bookingModal.classList.remove('hidden');
+            bookingModal.classList.add('flex');
+        }
+
+        function closeBookingModal() {
+            bookingModal.classList.add('hidden');
+            bookingModal.classList.remove('flex');
+        }
+
+        // Close modal when clicking outside dialog
+        bookingModal.addEventListener('click', (e) => {
+            if (e.target === bookingModal) {
+                closeBookingModal();
+            }
+        });
+
+        // Custom Toast Notification Helper
+        let toastTimeout;
+        function showToast(title, message) {
+            const toast = document.getElementById('toast-notification');
+            document.getElementById('toast-title').textContent = title;
+            document.getElementById('toast-message').textContent = message;
+            
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 5000);
+        }
+
+        // Copy Phone Number Helper (Iframe-safe execCommand fallback)
+        function copyPhoneNumber() {
+            const tempInput = document.createElement('input');
+            tempInput.value = '0880725140';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast('Phone Number Copied', 'Princess LT Scott (0880725140) is copied to your clipboard.');
+            } catch (err) {
+                showToast('Contact Number', 'Call or WhatsApp Princess LT Scott at 0880725140.');
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // Handle Modal Form Submission
+        document.getElementById('modal-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const clientName = document.getElementById('modal-client-name').value.trim();
+            const item = modalItemInput.value;
+            closeBookingModal();
+            this.reset();
+            showToast(
+                'Booking Request Received!',
+                `Thank you, ${clientName}! Princess LT Scott will reach out shortly regarding your ${item} inquiry (or call 0880725140 anytime).`
+            );
+        });
+
+        // Handle Footer Form Submission
+        document.getElementById('footer-booking-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('footer-name').value.trim();
+            const interest = document.getElementById('footer-interest').value;
+            this.reset();
+            showToast(
+                'Request Confirmed!',
+                `Thank you, ${name}! Your request for "${interest}" has been logged for Princess LT Scott (0880725140).`
+            );
+        });
+    </script>
+</body>
+</html>
